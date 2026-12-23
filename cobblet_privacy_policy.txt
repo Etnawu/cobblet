@@ -1,0 +1,45 @@
+Privacy policy for cobblet
+
+Last updated: 2026-12-22
+
+cobblet is a one-day planner made by ethan. We do not collect, receive, sell or share your data.
+
+What the app stores
+
+The app saves the blocks, markers and names you enter, your saved schedules, backup copies of any timeline or saved schedules it could not read, and your settings. This is stored by your browser on your device. We have no access to it.
+
+What the app does not do
+
+It has no accounts, advertising, analytics or tracking. It does not send your data over the internet, and it does not read the websites you visit.
+
+Exporting and importing
+
+You can export your schedules as calendar, image, text or backup files. These are made on your device and go only where you choose to save or share them. Files you import are read on your device and are not uploaded.
+
+Who can see your data
+
+Anyone who can use your browser profile or device can open the app and see your schedules. The data is not encrypted by the app, so please avoid entering passwords or other sensitive details.
+
+Deleting your data
+
+Open Settings and choose “Delete all my data”. Removing the app or clearing its data in your browser also deletes it. We cannot recover deleted data because we never had a copy.
+
+Files you have already exported, and anything you added to another calendar or app, are not affected. You need to delete those yourself.
+
+App stores and hosting
+
+The store you install from may collect its own information, such as download counts, under its own privacy policy.
+
+This page is hosted on GitHub Pages. GitHub may log the IP addresses of people who visit GitHub Pages sites, under its own privacy policy. We do not receive those logs.
+
+Children
+
+The app is a general planner and is not directed at children. It does not collect data from anyone, including children.
+
+Changes
+
+If a future version handles data differently, we will update this page before that version is released.
+
+Contact
+
+Open an issue on the cobblet page on GitHub. Issues are public, so please do not include personal details or anything from your schedule.
